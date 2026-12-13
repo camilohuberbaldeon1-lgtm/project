@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        /* body { background-color: gray; color: white; } */
+        body {
+            background-color: rgb(95, 170, 197);
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: blue;
+            background-color: aqua;
+            max-width: 220px;
+        }
+
+        p {
+            font-size: 18px;
+            color: rgb(34, 33, 33);
+        }
+
+        a:hover {
+            color: #5cc5ee;
+            /* Cambio de color */
+            text-decoration: underline;
+            /* Subrayado */
+        }
+
+        input[type="submit"]:hover {
+            background-color: #d90429;
+        }
+
+        button,
+        select {
+            font: inherit;
+            margin: 4px 0 12px;
+            padding: 6px 10px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            /* Margen para centrar */
+            padding: 30px;
+            /* Relleno interno */
+            background-color: #c5c6d3;
+            /* Fondo del contenedor */
+            border: 4px solid #8ae4e7;
+            /* Borde */
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+        li {
+           font-size: 1rem;
+           margin-bottom: 8px;
+           color: #7336c2;
+          }
+        .form-message {
+            color: #b00020;
+        }
+    </style>
+    <title> My first website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>About Myself</h1>
+        <p>Hi, I'm Camilo Huber and today I'm going to talk about myself. I'm a PC gaming fanatic; I love researching
+            components and I recently got my own PC.I love it and I'd also like to upgrade it for the video games I plan
+            to
+            play. I also like to draw and play rhythm games.also love seco de pollo, encebollado, bolón, and many other
+            typical dishes :D</p>
+        <section aria-label="Interactive page features">
+            <button type="button" id="message-button" aria-live="polite">Click to change this text</button>
+
+            <label for="background-color">Change background color:</label>
+            <select id="background-color">
+                <option value="rgb(95, 170, 197)">Blue (original)</option>
+                <option value="#f4a261">Warm orange</option>
+                <option value="#a8dadc">Light teal</option>
+                <option value="#cdb4db">Lavender</option>
+            </select>
+        </section>
+        <h3>My favorite hobbies</h3>
+        <ul>
+            <li>Play videogames</li>
+            <li>Drawing and painting</li>
+            <li>Play Volleyball</li>
+            <li>listen to music</li>
+            <h3>Pc Gamer
+
+            </h3>
+            <img src="imagenes/pc.jpg" width=380px height="400px" alt="">
+            <div><a href="https://www.youtube.com/">Web site i visited often</a>
+            </div>
+
+            <div>
+                <form action="submit.php" method="POST">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" aria-describedby="name-error">
+                    <p id="name-error" class="form-message" role="alert" hidden>Please enter your name.</p>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+
+                    <input type="submit" value="Submit">
+                </form>
+            </div>
+    </div>
+
+</body>
+
+</html>
